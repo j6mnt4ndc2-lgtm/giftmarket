@@ -1,0 +1,77 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>GiftMarket</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;background:#100d1c;color:white;font-family:Arial,sans-serif}
+
+header{padding:24px 18px;background:#1c1530}
+
+h1{margin:0;color:#c5a2ff}
+
+header p{color:#c8bfd8}
+
+main{padding:18px}
+
+input,button{padding:14px;border:0;border-radius:12px;font-size:16px}
+
+input{width:100%;margin-bottom:12px;background:#29213c;color:white}
+
+button{background:#9b63f5;color:white;font-weight:bold}
+
+.card{background:#211a32;padding:18px;border-radius:16px;margin-top:15px}
+
+.price{color:#c5a2ff;font-weight:bold}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎁 GiftMarket</h1>
+
+<p>Маркетплейс коллекционных подарков Telegram</p>
+
+</header>
+
+<main>
+
+<h2>Каталог подарков</h2>
+
+<input id="search" placeholder="Поиск подарков...">
+
+<div id="catalog">
+
+<div class="card">
+
+<h3>🎁 Коллекционные подарки</h3>
+
+<p>Здесь скоро появятся предложения продавцов.</p>
+
+</div>
+
+</div>
+
+<h2>Продать подарок</h2>
+
+<div class="card">
+
+<p>Хочешь разместить свой подарок?</p>
+
+<button onclick="alert('Размещение объявлений скоро появится!')">Добавить объявление</button>
